@@ -4,6 +4,6 @@
 
 # Bitcoin close, 7 December 2026
 
-$48,580.00 — Having twice failed just under 48,600 resistance within the weekly 45,846 to 48,631 range, steady spot consolidation around 48,420 will absorb residual sell pressure and push price back up to test resistance before a late-session close settles just underneath.
+$48,580.00 — After twice failing just under the 48,600 resistance, steady spot consolidation above 48,420 builds the liquidity required to break the range high and close at 48,580.
 
 Made on [make.fun](https://make.fun) - referral link: https://make.fun/r/v0jkntre
